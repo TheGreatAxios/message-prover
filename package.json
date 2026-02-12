@@ -4,6 +4,7 @@
   "packageManager": "yarn@4.4.1",
   "scripts": {
     "prove": "tsx proveMessage.ts",
+    "withdraw": "tsx withdraw.ts",
     "build": "tsc"
   },
   "dependencies": {
